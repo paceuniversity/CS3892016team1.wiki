@@ -1,10 +1,11 @@
-## The 2016 theme is:
+## The 2016 theme is: Apps for Brazil, relating to their culture and their customer market
 
 #* Building apps for Brazil
 
-### 1. What is the name of the app you want to develop? (Tentative name)
+### 1. What is the name of the app you want to develop? (Tentative name) 
 
 ### 2. What is the app you want to develop? (Description in less than 250 words)
+The app we want to develop is based on the current health crisis in Brazil. 
 
 ### 3. What is/are the problem/s you want to solve?
 
