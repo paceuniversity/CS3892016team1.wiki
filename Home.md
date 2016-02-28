@@ -13,7 +13,7 @@
 
 # Calendar
 
-Our project [calendar](http://bit.ly/23RV8On).
+Our project [calendar](http://bit.ly/20EFEc6).
 
 # Product Backlog
 
