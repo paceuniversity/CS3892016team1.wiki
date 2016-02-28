@@ -1,4 +1,4 @@
-## The 2016 theme is: Apps for Brazil, relating to their culture and their customer market
+## The 2016 theme is: Apps Relating to Brazilian Culture and Mobile Market
 
 #* Building apps for Brazil
 
@@ -9,7 +9,7 @@ Um Inimigo com asas
 The app we want to develop is based on the current health crisis in Brazil. The Zika Virus is a disease that is spread to people primarily through the bite of infected mosquitos. Our app will approach this health concern in a lighter manner. We will create a game, in which the different levels consist of the player preventing the spread of this virus by tapping on their screen whenever a mosquito is in sight. While playing each level, the user will find that each screen will have a background image of Brazilians. The player will win points by preventing the mosquitos from approaching the people before the disease is spread. We will also include an information screen that explains the origin of the Zika Virus, so players understand the significance of mosquitos in Brazil. 
 
 ### 3. What is/are the problem/s you want to solve?
-
+The problem that we want our app to solve is the lack of awareness of the health crisis in Brazil. While the majority of our app's services involve a game, we will still offer important information about the Zika Virus in our introduction screen. As more people use our app, the more attention will be given to the dire situation in Brazil, where many people are suffering from this illness. 
 
 ### 4. Who are the users you are targeting?
 
