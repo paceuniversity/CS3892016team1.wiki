@@ -11,6 +11,8 @@
 
 ## Idea Proposal
 
+The idea proposal can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal).
+
 ## Calendar
 
 Our project [calendar](http://bit.ly/20EFEc6).
