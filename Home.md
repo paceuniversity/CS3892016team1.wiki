@@ -1,28 +1,28 @@
-## App Name
+# App Name
 
-# The Team
+## The Team
 
 * Nida Butt
 * Marcus Ferreira
 * Russell Gee
 * Pedro Borges Pio
 
-# Project Description
+## Project Description
 
-# Idea Proposal
+## Idea Proposal
 
-# Calendar
+## Calendar
 
 Our project [calendar](http://bit.ly/20EFEc6).
 
-# Product Backlog
+## Product Backlog
 
-# Architecture and Design
+## Architecture and Design
 
-# Sprints
+## Sprints
 
-# Process Description
+## Process Description
 
-# Communications
+## Communications
 
-# Tools
+## Tools
