@@ -12,6 +12,7 @@ The app we want to develop is based on the current health crisis in Brazil. The 
 The problem that we want our app to solve is the lack of awareness of the health crisis in Brazil. While the majority of our app's services involve a game, we will still offer important information about the Zika Virus in our introduction screen. As more people use our app, the more attention will be given to the dire situation in Brazil, where many people are suffering from this illness. 
 
 ### 4. Who are the users you are targeting?
+Every game made for android usually has as a targeting user between 10 to 17 years, however since this game is a thematic game it also should focus at least a little bit at orders targets it can’t be to childish, the goal is to also make adults from 18 to 40 play it eventually 
 
 ### 5. How will this app solve the tackled problem/s? Provide a vision statement.
 
