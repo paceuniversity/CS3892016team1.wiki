@@ -27,3 +27,8 @@ This is an game, usually to make a game is quite hard and require some time, als
 
 
 ### 9. What similar apps exist on the market? (at least 5 apps with links and descriptions)
+1. Ant Smasher is a game in which ants crawl across the screen and the objective is to tap the ants to kill them. Other insects that appear on the screen are bees, but if a player taps the bees accidentally, they lose a life. This game app is similar to our app because it focuses on exterminating the ants by tapping the screen whenever they appear, just as our app involves tapping the screen whenever the mosquitoes appear.
+https://play.google.com/store/apps/details?id=com.bestcoolfungames.antsmasher&hl=en
+
+2. Fly Bugit is a game in which butterflies are flying through different environments and the user
+http://appshopper.com/mac/games/fly-bugit
