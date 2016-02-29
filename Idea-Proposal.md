@@ -15,11 +15,12 @@ The problem that we want our app to solve is the lack of awareness of the health
 Every game made for android usually has as a targeting user between 10 to 17 years, however since this game is a thematic game it also should focus at least a little bit at orders targets it can’t be to childish, the goal is to also make adults from 18 to 40 play it eventually 
 
 ### 5. How will this app solve the tackled problem/s? Provide a vision statement.
+Our app aims to raise awareness of the current Zika Virus outbreak in an entertaining way, by offering it in the form of a game. As the overall objective of the game is to prevent the mosquitoes from reaching humans, the underlying message is to remain aware and cautious of the mosquitoes spreading the disease further. Our overall vision is to have players downloading our app to enjoy our game, offer some basic information of the disease when they play it, and spread awareness from what they do inside the game. As a game is a social experience as well, as it catches on in popularity, it will be able to raise awareness on a large social scale while offering a fun experience.
 
 ### 6. What are the major features of the app?
 
 ### 7. How is this app unique? Why do users need this app?
-This app will be a game focus on the Aedes aegypti mosquito which can transmit several diseases such as yellow fever, Dengue and, the most recent one, Zica virus. The goal is to make it an entertainment for the user and at the same time aware how to prevent the diseases 
+This app will be a game focusing on the Aedes species mosquito which can transmit several diseases such as yellow fever, Dengue and, the focus for our app, Zika virus. Our app will have the player prevent these mosquitoes from spreading the disease further in a fun way. The goal is to make it entertaining for the user, by offering a fun game they can immerse themselves in, and at the same time spread awareness on preventing the disease.
 
 ### 8. What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
 This is an game, usually to make a game is quite hard and require some time, also none of the team members programed for android before, which can leave us to serious problems in time since we will still have to lean and get used to the platform (IDE and android). Also since it is a thematic app we have to get extra care with misgiving information, everything have to be correct with the theme.   
