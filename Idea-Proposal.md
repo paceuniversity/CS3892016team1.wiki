@@ -21,5 +21,8 @@ The problem that we want our app to solve is the lack of awareness of the health
 This app will be a game focus on the Aedes aegypti mosquito which can transmit several diseases such as yellow fever, Dengue and, the most recent one, Zica virus. The goal is to make it an entertainment for the user and at the same time aware how to prevent the diseases 
 
 ### 8. What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
+This is an game, usually to make a game is quite hard and require some time, also none of the team members programed for android before, which can leave us to serious problems in time since we will still have to lean and get used to the platform (IDE and android). Also since it is a thematic app we have to get extra care with misgiving information, everything have to be correct with the theme.   
+
+
 
 ### 9. What similar apps exist on the market? (at least 5 apps with links and descriptions)
