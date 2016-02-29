@@ -18,6 +18,7 @@ The problem that we want our app to solve is the lack of awareness of the health
 ### 6. What are the major features of the app?
 
 ### 7. How is this app unique? Why do users need this app?
+This app will be a game focus on the Aedes aegypti mosquito which can transmit several diseases such as yellow fever, Dengue and, the most recent one, Zica virus. The goal is to make it an entertainment for the user and at the same time aware how to prevent the diseases 
 
 ### 8. What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
 
