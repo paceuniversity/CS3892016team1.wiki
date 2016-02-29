@@ -24,11 +24,9 @@ This app will be a game focus on the Aedes aegypti mosquito which can transmit s
 ### 8. What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
 This is an game, usually to make a game is quite hard and require some time, also none of the team members programed for android before, which can leave us to serious problems in time since we will still have to lean and get used to the platform (IDE and android). Also since it is a thematic app we have to get extra care with misgiving information, everything have to be correct with the theme.   
 
-
-
 ### 9. What similar apps exist on the market? (at least 5 apps with links and descriptions)
 1. Ant Smasher is a game in which ants crawl across the screen and the objective is to tap the ants to kill them. Other insects that appear on the screen are bees, but if a player taps the bees accidentally, they lose a life. This game app is similar to our app because it focuses on exterminating the ants by tapping the screen whenever they appear, just as our app involves tapping the screen whenever the mosquitoes appear.
 https://play.google.com/store/apps/details?id=com.bestcoolfungames.antsmasher&hl=en
 
-2. Fly Bugit is a game in which butterflies are flying through different environments and the user
+2. Fly Bugit is a game in which butterflies are flying through different environments and the user must guide the butterfly through the different levels. When thinking of ideas that could be added to our app, we noticed the unique background images of this app as the butterfly flew around. Based on this, we decided to use prominent backgrounds with well-known places in Brazil while the mosquitos are flying on the screen. 
 http://appshopper.com/mac/games/fly-bugit
