@@ -3,9 +3,9 @@ Project Management:
  
 
 Technical:
-Android Studio
-GitHub 
+* Android Studio
+* GitHub 
 
 Communication: 
-Slack.com
-Email
+* Slack.com
+* Email
