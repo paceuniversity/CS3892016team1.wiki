@@ -2,12 +2,14 @@
 
 ## The Team      
 
-Photo | Name | Email | Role
+Team Photo
+
+Name | Email | Role
 --- | --- | --- | ---
-Photo | Nida Butt | nida.b94@gmail.com | Role 
-Photo | Marcus Ferreira | mf08578n@pace.edu | Role 
-Photo | Russell Gee | rgee258@gmail.com | Role 
-Photo | Pedro Borges Pio | pb44320n@pace.edu | Role 
+Nida Butt | nida.b94@gmail.com | Role 
+Marcus Ferreira | mf08578n@pace.edu | Role 
+Russell Gee | rgee258@gmail.com | Role 
+Pedro Borges Pio | pb44320n@pace.edu | Role 
 
 ## Project Description
 
