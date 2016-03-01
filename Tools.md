@@ -1,11 +1,11 @@
-** Project Management:**
-    1.
-    2.
-    3. 
+Project Management:
+Google Docs 
+ 
 
-**### Technical:**
-    1.Android Studio
-    2. 
+Technical:
+Android Studio
+GitHub 
 
-**### Communication: **
-1. Slack.com
+Communication: 
+Slack.com
+Email
