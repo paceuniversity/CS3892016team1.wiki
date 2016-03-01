@@ -22,8 +22,28 @@ Our project [calendar](http://bit.ly/20EFEc6).
 ## Product Backlog
 
 ## Architecture and Design
+• Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+## Content
+• Link to the content (questionnaire, pictures, links etc…)
+• This may be in GitHub issues and labelled as Content
+• We need to have access to all the content in one click!
+
 
 ## Sprints
+•	Sprint Planning / Goal
+•	Scrums
+o	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+•	Demo & Retrospectives (the demo has a video)
+•	Code
+o	Link to the code. Be sure that all team members contribute to the code.
+•	Testing
+o	Link to bug reports organized by sprint
+o	Testing report
+•	Auditing
+o	Red/orange/green status
+o	Auditing report
+
 
 ## Process Description
 
