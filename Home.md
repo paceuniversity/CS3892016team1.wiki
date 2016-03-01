@@ -34,18 +34,9 @@ Our project [calendar](http://bit.ly/20EFEc6).
 
 
 ## Sprints
-* Sprint Planning / Goal
-* Scrums
-    * Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-* Demo & Retrospectives (the demo has a video)
-* Code
-   * Link to the code. Be sure that all team members contribute to the code.
-* Testing
- * Link to bug reports organized by sprint
- * Testing report
-* Auditing
- * Red/orange/green status
- * Auditing report
+[Sprint 1](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-1)
+[Sprint 2](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-2)
+[Sprint 3](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-3)
 
 ## Process Description
 • Reflection on the process used during the project (to be done at the end of the semester)
