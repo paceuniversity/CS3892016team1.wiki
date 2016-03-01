@@ -26,6 +26,7 @@ Our project [calendar](http://bit.ly/20EFEc6).
 ## Process Description
 
 ## Communications
+The Communications can be found [here] (https://github.com/paceuniversity/CS3892016team1/wiki/Communications)
 
 ## Tools
 The Tools can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Tools)
