@@ -22,15 +22,15 @@ The idea proposal can be found [here](https://github.com/paceuniversity/CS389201
 Our project [calendar](http://bit.ly/20EFEc6).
 
 ## Product Backlog
-• Link to the issues labelled by ‘Product Backlog’
+* Link to the issues labelled by ‘Product Backlog’
 
 ## Architecture and Design
-• Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ## Content
-• Link to the content (questionnaire, pictures, links etc…)
-• This may be in GitHub issues and labelled as Content
-• We need to have access to all the content in one click!
+* Link to the content (questionnaire, pictures, links etc…)
+* This may be in GitHub issues and labelled as Content
+* We need to have access to all the content in one click!
 
 
 ## Sprints
@@ -41,7 +41,7 @@ Our project [calendar](http://bit.ly/20EFEc6).
 [Sprint 3](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-3)
 
 ## Process Description
-• Reflection on the process used during the project (to be done at the end of the semester)
+* Reflection on the process used during the project (to be done at the end of the semester)
 
 ## Communications
 The Communications can be found [here] (https://github.com/paceuniversity/CS3892016team1/wiki/Communications)
