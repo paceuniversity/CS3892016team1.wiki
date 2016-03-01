@@ -1,11 +1,10 @@
 Project Management:
-* Google Docs 
+* Google Calendar - will be used as a method of setting deadlines to keep the team members motivated to complete each task that they have agreed to do before a given time and date
  
-
 Technical:
-* Android Studio
-* GitHub 
+* Android Studio - as an IDE for our Code
+* GitHub - as a method of sharing changes that each team member creates while working on the code
 
 Communication: 
-* Slack.com
-* Email
+* Slack.com - as a way of sending messages to each team member to discuss updates, concerns, or issues while working on the app
+* Email - As an alternative to slack.com, team members can also email each other to discuss information about the app. 
