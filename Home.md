@@ -20,6 +20,7 @@ The idea proposal can be found [here](https://github.com/paceuniversity/CS389201
 Our project [calendar](http://bit.ly/20EFEc6).
 
 ## Product Backlog
+• Link to the issues labelled by ‘Product Backlog’
 
 ## Architecture and Design
 • Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
