@@ -2,10 +2,10 @@
 
 ## The Team
 
-* Nida Butt
-* Marcus Ferreira
-* Russell Gee
-* Pedro Borges Pio
+* Nida Butt- nida.b94@gmail.com
+* Marcus Ferreira- mf08578n@pace.edu
+* Russell Gee-	rgee258@gmail.com
+* Pedro Borges Pio - pb44320n@pace.edu
 
 ## Project Description
 
