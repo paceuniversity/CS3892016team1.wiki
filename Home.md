@@ -6,10 +6,10 @@ Team Photo
 
 Name | Email | Role
 --- | --- | --- | ---
-Nida Butt | nida.b94@gmail.com | Role 
-Marcus Ferreira | mf08578n@pace.edu | Role 
-Russell Gee | rgee258@gmail.com | Role 
-Pedro Borges Pio | pb44320n@pace.edu | Role 
+Nida Butt | nida.b94@gmail.com | Developer
+Marcus Ferreira | mf08578n@pace.edu | Content Manager 
+Russell Gee | rgee258@gmail.com | Scrum Master
+Pedro Borges Pio | pb44320n@pace.edu | Product Owner
 
 ## Project Description
 
