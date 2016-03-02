@@ -15,11 +15,11 @@ Pedro Borges Pio | pb44320n@pace.edu | Role
 
 ## Idea Proposal
 
-The idea proposal can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal).
+The Idea Proposal can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal).
 
 ## Calendar
 
-Our project [calendar](http://bit.ly/20EFEc6).
+Our project [Calendar](http://bit.ly/20EFEc6).
 
 ## Product Backlog
 * Link to the issues labelled by ‘Product Backlog’
