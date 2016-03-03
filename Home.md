@@ -2,7 +2,7 @@
 
 ## The Team      
 
-Team Photo
+![Team Photo](https://lh3.googleusercontent.com/0PWBgj6mg3Bqx6uYcwIpe81Tp_FdhrgMCPGRMrVyTVAFbx_8-jP-O2yAnGNxeL2fg0UEYe2QKQhFZqITRboHuC6BeV9Z-JiDhTIH2UuGyIajsfnyRC5aPLFSRCkBgfgMSiq4dAV8sPL1bRt5XHlFj2wurssC6xKmVUJMLQ1ljHoxZqkQ3M8jQ-cEfDVZ40X56sw6RJE-qW_ZrcVMfkORtbUA6JAyS1TVUGDqft221G6XbGiZst_Y8_Wzr88wqkGmQuSupduRv6t0MyCuIgJK33vd__ygb9mlM7Y_bmD3lGwrcriuNIFzEA6U_Ed1exM9cznCt45_mcHO6Ca-pBh5gGbbZzGV7jVPOwQd8BO-8FsdsNLCBy7GfT01ryO89HRdtaBsxBgohHJ6P8QFC5wz74MpSO9l30UoxnbKobQhYWmXI6yj0U450KmunW0jc_0HI-gyAPdmoTsRLcfqCHPz0hVudnTZK2fbvXDyAyOTE2mlbTBT-TRRkLDkfH8YDmgycNDOeq81X49-C8WKBziB22KhOLYZJ7ZY78rW3rB7U7POS2PcTulyMxtBBLwLNOAjU7Ud=w740-h555-no)
 
 Name | Email | Role
 --- | --- | --- | ---
