@@ -16,11 +16,11 @@ Pedro Borges Pio | pb44320n@pace.edu | Product Owner
 There are many ways to raise awareness about current situations, and what better way is there than by playing a game? To spread awareness about the current Zika Virus in Brazil, we are developing our app, Un Inimigo com Asas. Based on a mix of popular tower defense and arcade games, help slow the spread of the Zika Virus by eliminating the mosquitoes before they reach the humans. Enjoy playing in different settings of Brazil, improving your skill as you work to stop the spread of the Zika Virus, and learning more about this disease while you play.
 ## Idea Proposal
 
-The Idea Proposal can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal).
+The Idea Proposal can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal)
 
 ## Calendar
 
-Our project [Calendar](http://bit.ly/20EFEc6).
+Our project [Calendar](http://bit.ly/20EFEc6)
 
 ## Product Backlog
 [Preliminary Backlog Work](https://github.com/paceuniversity/CS3892016team1/wiki/Preliminary-Backlog-Work)
@@ -50,4 +50,4 @@ Our project [Backlog](https://drive.google.com/open?id=1fLOx0lw-NdtiehLHyflOL-zB
 The Communications can be found [here] (https://github.com/paceuniversity/CS3892016team1/wiki/Communications)
 
 ## Tools
-The Tools can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Tools).
+The Tools can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Tools)
