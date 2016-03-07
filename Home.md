@@ -25,7 +25,7 @@ Our project [Calendar](http://bit.ly/20EFEc6)
 ## Product Backlog
 [Preliminary Backlog Work](https://github.com/paceuniversity/CS3892016team1/wiki/Preliminary-Backlog-Work)
 
-Our project [Backlog](https://drive.google.com/open?id=1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA)
+Our project [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
 
 ## Architecture and Design
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
