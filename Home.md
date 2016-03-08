@@ -2,7 +2,7 @@
 
 ## The Team      
 
-![Team Photo](https://lh3.googleusercontent.com/rhSCaS6Zj4ETRCV1NRTpX3d6Ax2aigLTjFmlhldhLah9JYVfPdPl9jY182mqSSFtLhvl2cw2fllhdvNMvMnWm7ne4-Zo43k4Ezci7vAeKEDTkZMZbhD0Waf9J8pmUSTph5k8XWdVugyRdurWO5IWTHVE6ReZh9rHvp6FzYMDYXAJ9esYi9BAUemWEGwByTgOAvpMos3iDHyuEyuLbjhyM2hEbYwf_P2dXtCxShzw6TCOfWn3-wxBLSLVkW2cUXFJwPwJZ632y7nxJ7q0iHQK2C5GFlh90uJwUHdA7Kti_fL79ywipO5_5QcgcxEOWS9NA6yTjrU22v3g18RtS1LKad9JEAMc7FN5N50G2wUumY-V8WG8NeUBSvfJj7gVRAWk6I8sAmoKaAM0KrBnLtji3doDBwJqhuT-d38E9RA60EV54wxvaLxHUgixzum2R1jv82vJLByoMI2Ejzb4pcKC_4Rqx3dVQCGM65Hu5KWYn7NZG7kZoFGznRgtEWYi4FrqC656JY4Q_AKkpXwSPLRvfvqq8cX-wNQ4gyINvNHgdQS7_6laCATCsIZ13EvcVJLdPg9d=w499-h335-no)
+![Team Photo](https://github.com/rgee258/CS389-Photos/blob/master/CS389TeamPhoto.jpg)
 
 Name | Email | Role
 --- | --- | --- | ---
