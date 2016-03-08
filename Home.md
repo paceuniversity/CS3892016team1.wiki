@@ -22,9 +22,12 @@ The Idea Proposal can be found [here](https://github.com/paceuniversity/CS389201
 
 Our project [Calendar](http://bit.ly/20EFEc6)
 
-## Product Backlog
+## Preliminary Work
 [Preliminary Backlog Work](https://github.com/paceuniversity/CS3892016team1/wiki/Preliminary-Backlog-Work)
 
+[Requirements Validation Sketch](https://github.com/paceuniversity/CS3892016team1/wiki/Requirements-Validation-Sketch)
+
+## Product Backlog
 Our project [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
 
 ## Architecture and Design
