@@ -6,5 +6,5 @@ Technical:
 * GitHub - as a method of sharing changes that each team member creates while working on the code
 
 Communication: 
-* Slack.com - as a way of sending messages to each team member to discuss updates, concerns, or issues while working on the app
+* [Slack](https://cs3892016.slack.com/) - as a way of sending messages to each team member to discuss updates, concerns, or issues while working on the app. 
 * Email - As an alternative to slack.com, team members can also email each other to discuss information about the app. 
