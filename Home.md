@@ -30,6 +30,10 @@ Our project [Calendar](http://bit.ly/20EFEc6)
 ## Product Backlog
 Our project [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
 
+## UI/UX
+
+[UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb6-cc4f80fbebca&v=2)
+
 ## Architecture and Design
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
