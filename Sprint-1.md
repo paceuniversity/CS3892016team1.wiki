@@ -1,4 +1,4 @@
-##Sprint Planning / Goals
+##Sprint Planning / Goal
 
 All Members
 * Learn Unity [Time: 8 Hours]
