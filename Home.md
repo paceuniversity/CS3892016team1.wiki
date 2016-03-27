@@ -22,13 +22,13 @@ The Idea Proposal can be found [here](https://github.com/paceuniversity/CS389201
 
 Our project [Calendar](http://bit.ly/20EFEc6)
 
-## Preliminary Work
-[Preliminary Backlog Work](https://github.com/paceuniversity/CS3892016team1/wiki/Preliminary-Backlog-Work)
-
-[Requirements Validation Sketch](https://github.com/paceuniversity/CS3892016team1/wiki/Requirements-Validation-Sketch)
-
 ## Product Backlog
-Our project [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
+
+Our product [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
+
+[Preliminary Product Backlog Work](https://github.com/paceuniversity/CS3892016team1/wiki/Preliminary-Backlog-Work)
+
+[Requirements / Product Backlog Validation Sketch](https://github.com/paceuniversity/CS3892016team1/wiki/Requirements-Validation-Sketch)
 
 ## UI/UX
 
@@ -41,7 +41,6 @@ Our project [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyf
 * Link to the content (questionnaire, pictures, links etc…)
 * This may be in GitHub issues and labelled as Content
 * We need to have access to all the content in one click!
-
 
 ## Sprints
 [Sprint 1](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-1)
