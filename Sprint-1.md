@@ -39,7 +39,14 @@ US 36: Game Over - 4 Hours
 * Transition to Game Over
 
 ##Scrums
- * Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+
+###3/28 Scrum
+
+Russell
+
+1. As we have not had any previous Scrums, for the first Scrum, I began to learn Unity by going through some documentation and tutorials to understand the basis of how to use it.
+2. Until the next Scrum, I will continue learning Unity and begin to try out the SDK further, aiming to start coding in Unity.
+3. The obstacles impeding my progress are finding some more illustrative guides to Unity, as some of the documentation, tutorials, and general usage of Unity with Android is confusing at times.
 
 ##Demo & Retrospectives 
  * The demo has a video
