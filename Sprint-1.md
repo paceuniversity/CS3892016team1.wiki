@@ -1,35 +1,41 @@
 ##Sprint Planning / Goal
 
-All Members
-* Learn Unity [Time: 8 Hours]
-* Decide on Design [Time: 4 Hours]
+Total Number of User Stories: 5
 
-US 22 (Partial) - [Nida]
-* Time: 4 Hours
-* Mosquito Functions:
- * Mosquito Movement
- * Mosquito Health
- * Mosquito Damage
- * Mosquito Hitbox
- * Mosquito Counter (How many die each time they are tapped)
+Total Time: 28 Hours
 
-US 23 - [Marcus]
-* Time: 4 Hours
+Research #1: Learn Unity - 8 Hours
+
+Research #2: Design Decisions - 4 Hours
+
+US 22 (Partial): Mosquito Functions - 4 Hours
+* Assigned to: Nida
+* Mosquito Movement
+* Mosquito Health
+* Mosquito Damage
+* Mosquito Hitbox
+* Mosquito Counter (How many die each time they are tapped)
+
+US 23: House Setup - 4 Hours
+* Assigned to: Marcus
 * House Health
 * House Location
 * House Hitbox
 
-US 28 - [Russell]
-* Time: 4 Hours
+US 28: Weapon Setup - 4 Hours
+* Assigned to: Russell
 * Starting Damage Value
 * Decrement Mosquito Health
 * Weapon Names
 
-US 27, US 36 - [Pedro]
-* Time: 4 Hours
+US 27: Health Bar - 3 Hours
+* Assigned to: Pedro
 * Player Health Count
 * Starting Value
 * Health Decrement
+
+US 36: Game Over - 4 Hours
+* Assigned to: Pedro
 * Transition to Game Over
 
 ##Scrums
