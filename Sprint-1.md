@@ -45,16 +45,36 @@ US 36: Game Over - 1 Hour
 Russell
 
 1. Learning about Unity has continued since the last Scrum, I’ve begun to look at video tutorials on scripting in Unity and began to try writing some example scripts based on touch inputs, which will be useful for the damage interaction in our game.
+
 2. For the next Scrum, I will continue to further my knowledge of Unity and begin to write some type of touch input for the weapon user story I’ve been tasked with.
+
 3. The biggest impeding obstacles are finding some better documentation for Unity in Android specifically, testing scripts which may need a better emulator, and considering what Unity files will need to be added onto our repository.
+
+Nida
+
+1. Since the last Scrum, I have continued to learn Unity and Android as the other members of my team. No code has been implemented yet because I am not completely confident in all the material I have learned.
+
+2. Until the next Scrum, I will research more about the tools that our app requires in order to further the progression of the project. 
+
+3. The obstacles that are impeding my progress are the lack of beginner tutorials available for learning Unity. Beginner tutorials would allow me to have a better understanding of the way Unity works  
 
 ###3/28 Scrum
 
 Russell
 
 1. As we have not had any previous Scrums, for the first Scrum, I began to learn Unity by going through some documentation and tutorials to understand the basis of how to use it.
+
 2. Until the next Scrum, I will continue learning Unity and begin to try out the SDK further, aiming to start coding in Unity.
+
 3. The obstacles impeding my progress are finding some more illustrative guides to Unity, as some of the documentation, tutorials, and general usage of Unity with Android is confusing at times.
+
+Nida
+
+1. For the first Scrum, I attempted to learn Unity and its functionalities. Additionally, I explored how Unity works with Android. 
+
+2. Prior to the next Scrum, I will attempt to implement code in Unity, specifically to produce movement in objects on the screen. 
+
+3. The obstacles that are impeding my progress are my complete lack of knowledge of both Unity and Android. I don't have any experience in game programming, so learning these tools within an extremely tight time range is incredibly difficult.  
 
 ##Demo & Retrospectives 
  * The demo has a video
