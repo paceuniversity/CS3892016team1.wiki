@@ -34,7 +34,7 @@ US 27: Health Bar - 3 Hours
 * Starting Value
 * Health Decrement
 
-US 36: Game Over - 4 Hours
+US 36: Game Over - 1 Hour
 * Assigned to: Pedro
 * Transition to Game Over
 
