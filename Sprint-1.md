@@ -40,6 +40,14 @@ US 36: Game Over - 4 Hours
 
 ##Scrums
 
+###3/30 Scrum
+
+Russell
+
+1. Learning about Unity has continued since the last Scrum, I’ve begun to look at video tutorials on scripting in Unity and began to try writing some example scripts based on touch inputs, which will be useful for the damage interaction in our game.
+2. For the next Scrum, I will continue to further my knowledge of Unity and begin to write some type of touch input for the weapon user story I’ve been tasked with.
+3. The biggest impeding obstacles are finding some better documentation for Unity in Android specifically, testing scripts which may need a better emulator, and considering what Unity files will need to be added onto our repository.
+
 ###3/28 Scrum
 
 Russell
