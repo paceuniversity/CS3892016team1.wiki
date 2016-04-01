@@ -56,7 +56,16 @@ Nida
 
 2. Until the next Scrum, I will research more about the tools that our app requires in order to further the progression of the project. 
 
-3. The obstacles that are impeding my progress are the lack of beginner tutorials available for learning Unity. Beginner tutorials would allow me to have a better understanding of the way Unity works  
+3. The obstacles that are impeding my progress are the lack of beginner tutorials available for learning Unity. Beginner tutorials would allow me to have a better understanding of the way Unity works 
+
+Pedro
+
+1.Since last scrum I wasn't able to do anything, I got a combination of personal problems and others courses works that didn't allow me to do so 
+
+2.For next scrum I intend to have finish the study of the unity and also have some ideas about the design.
+
+3.At this scrum my only obstacles were lack of time.
+ 
 
 ###3/28 Scrum
 
@@ -75,6 +84,15 @@ Nida
 2. Prior to the next Scrum, I will attempt to implement code in Unity, specifically to produce movement in objects on the screen. 
 
 3. The obstacles that are impeding my progress are my complete lack of knowledge of both Unity and Android. I don't have any experience in game programming, so learning these tools within an extremely tight time range is incredibly difficult.  
+
+Pedro
+
+1.This was the first scrum, on tuesday I began leaning a little of unity, I haven't done any other work later, only worked about one hour at this day
+
+2.I will not be able to do any work until next scrum, because I will have some lack of time at the beginning of the week
+
+3.The obstacles until now are the lack of knowledge in the unity platform and some personal problem that are taking some of my time, I believe that by march 31 I will have some time to go back to the work
+
 
 ##Demo & Retrospectives 
  * The demo has a video
