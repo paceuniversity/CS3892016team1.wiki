@@ -60,11 +60,11 @@ Nida
 
 Pedro
 
-1.Since last scrum I wasn't able to do anything, I got a combination of personal problems and others courses works that didn't allow me to do so 
+1. Since last scrum I wasn't able to do anything, I got a combination of personal problems and others courses works that didn't allow me to do so 
 
-2.For next scrum I intend to have finish the study of the unity and also have some ideas about the design.
+2. For next scrum I intend to have finish the study of the unity and also have some ideas about the design.
 
-3.At this scrum my only obstacles were lack of time.
+3. At this scrum my only obstacles were lack of time.
  
 
 ###3/28 Scrum
@@ -87,11 +87,11 @@ Nida
 
 Pedro
 
-1.This was the first scrum, on tuesday I began leaning a little of unity, I haven't done any other work later, only worked about one hour at this day
+1. This was the first scrum, on tuesday I began leaning a little of unity, I haven't done any other work later, only worked about one hour at this day
 
-2.I will not be able to do any work until next scrum, because I will have some lack of time at the beginning of the week
+2. I will not be able to do any work until next scrum, because I will have some lack of time at the beginning of the week
 
-3.The obstacles until now are the lack of knowledge in the unity platform and some personal problem that are taking some of my time, I believe that by march 31 I will have some time to go back to the work
+3. The obstacles until now are the lack of knowledge in the unity platform and some personal problem that are taking some of my time, I believe that by march 31 I will have some time to go back to the work
 
 
 ##Demo & Retrospectives 
