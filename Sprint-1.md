@@ -66,7 +66,13 @@ Pedro
 
 3. At this scrum my only obstacles were lack of time.
  
+Marcus
 
+1. Continued studies on Unity, no implementation yet since i want to make sure i understand it before doing anything.
+
+2. I will continue studying Unity until I come up with what I need. I will try to change it to a more practical study with more basic implementations.
+
+3. I think that the main obstacle is the way that I'm studying.
 ###3/28 Scrum
 
 Russell
@@ -93,7 +99,13 @@ Pedro
 
 3. The obstacles until now are the lack of knowledge in the unity platform and some personal problem that are taking some of my time, I believe that by march 31 I will have some time to go back to the work
 
+Marcus
 
+1. As the first scrum, the focus was on understand how unity works on android.
+
+2. On the next scrum I will continue studying Unity and hopefully start some coding.
+
+3. The lack of knowledge on Unity is being the main obstacle so far, as I thought it would be a lot simpler.
 ##Demo & Retrospectives 
  * The demo has a video
 
