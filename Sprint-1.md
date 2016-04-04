@@ -50,6 +50,13 @@ Russell
 
 3. The obstacles impeding my progress is the change in scripting from Unity 4 to 5. A lot of tutorials use the syntax and functions of 4, which are different in 5 and either unable to be used or need to be changed accordingly. I am also having difficulties getting the Android Studio emulator to test run Unity project apk builds.
 
+Nida
+
+1. Since the last Scrum, I have practiced coding with Unity and have become more familiar with its functionalities. 
+
+2. For the next Scrum, I plan to gather information about the Zika Virus in order to create the Information Page for our game. This page will be made in Unity as a scene. 
+
+3. The obstacles impeding my progress is a way to condense the amount of data that is available on the Zika Virus in order to give the game player a short introduction to the illness rather than an in-depth summary of its symptoms and treatments.  
 
 ###3/30 Scrum
 
@@ -118,6 +125,7 @@ Marcus
 2. On the next scrum I will continue studying Unity and hopefully start some coding.
 
 3. The lack of knowledge on Unity is being the main obstacle so far, as I thought it would be a lot simpler.
+
 ##Demo & Retrospectives 
  * The demo has a video
 
