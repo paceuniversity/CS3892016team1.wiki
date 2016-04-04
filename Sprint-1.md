@@ -40,6 +40,17 @@ US 36: Game Over - 1 Hour
 
 ##Scrums
 
+###4/4 Scrum
+
+Russell
+
+1. Since the last Scrum I created some of our basic game objects, such as the mosquito and house, and started some basics scripts to make mosquito movement and started the base for the weapons script.
+
+2. For the next Scrum I aim to add touch functionality that will allow the mosquitos to receive damage and be removed from the game in time for the demo.
+
+3. The obstacles impeding my progress is the change in scripting from Unity 4 to 5. A lot of tutorials use the syntax and functions of 4, which are different in 5 and either unable to be used or need to be changed accordingly. I am also having difficulties getting the Android Studio emulator to test run Unity project apk builds.
+
+
 ###3/30 Scrum
 
 Russell
@@ -73,6 +84,7 @@ Marcus
 2. I will continue studying Unity until I come up with what I need. I will try to change it to a more practical study with more basic implementations.
 
 3. I think that the main obstacle is the way that I'm studying.
+
 ###3/28 Scrum
 
 Russell
