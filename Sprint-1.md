@@ -128,10 +128,12 @@ Marcus
 
 ##Demo & Retrospectives 
  * Total Number of User Stories Planned: 5
-   Total Number of User Stories Implemented: 2 
+ * Total Number of User Stories Implemented: 2 
    
-   Total Time: 28 Hours
-   Total Time Taken: 40 Hours
+ * Total Time: 28 Hours
+ * Total Time Taken: 40 Hours
+
+Video: [Sprint 1 Demo](https://youtu.be/RRMes057NIw)
 
 Summary: In order to create a successful product in an efficient time manner, the team should start communicating more often. Each team member should check slack a few times a day to make sure they are not missing important messages regarding the project. The team should also start organizing their time better. Since each of us carries the burden of responsibilities from our other classes, it is important to make a set time where work must be done for the project. This method of organizing time will allow a portion of the project to be complete during each scrum. In terms of what the team should stop doing, the team should stop trying to learn the tools all on their own. It is important to bring up questions concerning the tools we are using, especially Unity on slack. Instead of searching the internet for the answers to the question, another team member may be able to answer the questions, which will save time for the progression of the product overall. The team should continue to develop sections of the game during the sprints. As long as code is being developed and discussed among the team members, the game will be successfully made.     
 
