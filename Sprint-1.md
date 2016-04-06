@@ -128,7 +128,7 @@ Marcus
 
 ##Demo & Retrospectives 
  * Total Number of User Stories Planned: 5
- * Total Number of User Stories Implemented: 2 
+ * Total Number of User Stories Implemented: 3 
    
  * Total Time: 28 Hours
  * Total Time Taken: 40 Hours
@@ -141,17 +141,13 @@ Burndown Chart for the Sprint:
 
 What Needs to Be Done:
 
-1. The Menu Panels Need to be Created so the User can navigate through the game easily
-2. Background images need to be added to the panels  
-3. Additional features that will be added to the game if time permits it include the Leadership board and the Gallery of Mosquitoes 
+1. Touch input for the user to actually play the game
+2. More gameplay elements
+2. The menu scenes need to be created so the user can navigate through the game easily
+3. Background images need to be added to the panels  
+4. Additional features that will be added to the game if time permits it include the Leadership board and the Gallery of Mosquitoes 
 
 ##Code
-   * Link to the code. Be sure that all team members contribute to the code.
-
-##Testing
- * Link to bug reports organized by sprint
- * Testing report
-
-##Auditing
- * Red/orange/green status
- * Auditing report
+   
+ * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
+ * [Sprint 1 Demo .apk](https://github.com/rgee258/CS389-Team1-Sprint1-apk)
