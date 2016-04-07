@@ -139,6 +139,8 @@ Summary: In order to create a successful product in an efficient time manner, th
 
 Burndown Chart for the Sprint:
 
+![Sprint 1 Burndown Chart](https://github.com/rgee258/CS389-Photos/blob/master/Sprint1Burndown.PNG)
+
 What Needs to Be Done:
 
 1. Touch input for the user to actually play the game
