@@ -1,5 +1,33 @@
 ##Sprint Planning / Goals
 
+Total Number of User Stories: 8
+Total Number of Hours: 16
+
+US 1 : Welcome Screen - 2 Hours
+- Assigned to Pedro
+
+US 4- Pause Functionality - 2 Hours
+- Assigned to Marcus
+
+US 17- Unpause Functionality - 2 Hours 
+-Assigned to Marcus 
+
+US 28- Touch Input- 3 Hours
+- Assigned to Russell
+
+US 3 - Instructions Page - 3 Hours
+- Assigned to Nida
+
+US 9 - Background and Graphics -  2 Hours
+- Assigned to Nida
+
+US 27- Health Bar- 2 Hours
+-Assigned to Pedro
+
+US 24- Game Progression - 3 Hours
+- Assigned to Russell
+
+
 ##Scrums
  * Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 
