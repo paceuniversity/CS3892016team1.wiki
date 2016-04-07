@@ -133,7 +133,11 @@ Marcus
  * Total Time: 28 Hours
  * Total Time Taken: 40 Hours
 
-Video: [Sprint 1 Demo](https://youtu.be/RRMes057NIw)
+ * [Sprint 1 Demo Video](https://youtu.be/RRMes057NIw)
+
+Code: 
+ * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
+ * [Sprint 1 Demo .apk](https://github.com/rgee258/CS389-Team1-Sprint1-apk)
 
 Summary: In order to create a successful product in an efficient time manner, the team should start communicating more often. Each team member should check slack a few times a day to make sure they are not missing important messages regarding the project. The team should also start organizing their time better. Since each of us carries the burden of responsibilities from our other classes, it is important to make a set time where work must be done for the project. This method of organizing time will allow a portion of the project to be complete during each scrum. In terms of what the team should stop doing, the team should stop trying to learn the tools all on their own. It is important to bring up questions concerning the tools we are using, especially Unity on slack. Instead of searching the internet for the answers to the question, another team member may be able to answer the questions, which will save time for the progression of the product overall. The team should continue to develop sections of the game during the sprints. As long as code is being developed and discussed among the team members, the game will be successfully made.     
 
@@ -147,9 +151,4 @@ What Needs to Be Done:
 2. More gameplay elements
 2. The menu scenes need to be created so the user can navigate through the game easily
 3. Background images need to be added to the panels  
-4. Additional features that will be added to the game if time permits it include the Leadership board and the Gallery of Mosquitoes 
-
-##Code
-   
- * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
- * [Sprint 1 Demo .apk](https://github.com/rgee258/CS389-Team1-Sprint1-apk)
+4. Additional features that will be added to the game if time permits it include the Leadership board and the Gallery of Mosquitoes
