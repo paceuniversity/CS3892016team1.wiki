@@ -30,17 +30,16 @@ Our product [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyf
 
 [Requirements / Product Backlog Validation Sketch](https://github.com/paceuniversity/CS3892016team1/wiki/Requirements-Validation-Sketch)
 
-## UI/UX
+## Architecture and Design
 
+Design
 [UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb6-cc4f80fbebca&v=2)
 
-## Architecture and Design
-* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-
-## Content
-* Link to the content (questionnaire, pictures, links etc…)
-* This may be in GitHub issues and labelled as Content
-* We need to have access to all the content in one click!
+Architecture
+* Game Objects: The buildings blocks of the Unity engine that consist of components to create gameplay elements.
+* Sprites: Components used for handling 2D images used in our project.
+* Scripts: Programmed components of game objects that can be created to produce effects with game objects beyond the scope of what is already provided by Unity. C# is the language used for our scripts.
+* Scenes: Transitional entities containing game objects and their components. Multiple are used in Unity projects, and can be used for various purposes, such as developing gameplay or menus.
 
 ## Sprints
 [Sprint 1](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-1)
