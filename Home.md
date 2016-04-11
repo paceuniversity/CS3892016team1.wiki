@@ -37,7 +37,10 @@ Design
 * [UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb6-cc4f80fbebca&v=2)
 
 Architecture
+* Unity Engine: The engine used for developing our game. All of the components we use in game creation will be derivative of the Unity engine.
 * Game Objects: The buildings blocks of the Unity engine that consist of components to create gameplay elements.
+* Prefabs: A collection of game objects bundled together into a single object. Used for creating entities containing multiple game objects.
+* Components: Different parts of game objects that come in varying types. Multiple components can be used in a game object to produce specific effects associated with said object.
 * Sprites: Components used for handling 2D images used in our project.
 * Scripts: Programmed components of game objects that can be created to produce effects with game objects beyond the scope of what is already provided by Unity. C# is the language used for our scripts.
 * Scenes: Transitional entities containing game objects and their components. Multiple are used in Unity projects, and can be used for various purposes, such as developing gameplay or menus.
