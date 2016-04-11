@@ -35,7 +35,16 @@ US 24- Game Progression - 3 Hours
 - Add to the game with multiple mosquitos flying throughout the screen while the game is in progress
 
 ##Scrums
- * Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+
+###4/11 Scrum
+
+Russell
+
+1. Since the last scrum, we began Sprint 2, and my tasks shifted towards touch input for the game and game progression having multiple mosquitoes. So far I’ve done some research into touch input to learn the touch data structure and have some idea of how to read in touches, but have yet to implement anything yet.
+
+2. For the next Scrum I plan on continuing research with touch input and look into how raycasts work, which may or not be needed for the game’s touch input. Additionally, I have the idea of improving game progression by adding spawns for the mosquitoes, but for now my focus will lie on learning touch input implementation.
+
+3. The biggest impediment for this Scrum and likely the next Scrum is going to be the amount of time available I have to work on the project. This week I have a lot of work for other classes that is taking up my time, so research may be done for my tasks for most of this week while implementation will likely be towards the weekend.
 
 ##Demo & Retrospectives 
  * The demo has a video
