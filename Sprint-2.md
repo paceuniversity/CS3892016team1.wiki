@@ -17,7 +17,7 @@ US 17- Unpause Functionality - 2 Hours
 
 US 28- Touch Input- 3 Hours
 - Assigned to Russell
-
+- Add a touch input to the game, allowing users to eliminate the mosquitos on the screen by tapping on each one to gain points
 US 3 - Instructions Page - 3 Hours
 - Assigned to Nida
 -Create the information Page for the Game, so that users can read about the Zika Virus and understand why the game is based on this disease
@@ -32,7 +32,7 @@ US 27- Health Bar- 2 Hours
 
 US 24- Game Progression - 3 Hours
 - Assigned to Russell
-
+- Add to the game with multiple mosquitos flying throughout the screen while the game is in progress
 
 ##Scrums
  * Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
