@@ -9,9 +9,11 @@ US 1 : Welcome Screen - 2 Hours
 
 US 4- Pause Functionality - 2 Hours
 - Assigned to Marcus
+-Create a pause functionality, allowing the users to play the game whenever they prefer to do so
 
 US 17- Unpause Functionality - 2 Hours 
 -Assigned to Marcus 
+-Create an unpause functionality, allowing the users to cease to play the game whenever they play to do so
 
 US 28- Touch Input- 3 Hours
 - Assigned to Russell
