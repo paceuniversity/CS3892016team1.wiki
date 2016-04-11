@@ -46,6 +46,14 @@ Russell
 
 3. The biggest impediment for this Scrum and likely the next Scrum is going to be the amount of time available I have to work on the project. This week I have a lot of work for other classes that is taking up my time, so research may be done for my tasks for most of this week while implementation will likely be towards the weekend.
 
+Nida
+
+1. Since the last scrum, I have worked on creating an Information Page that consists of facts about the Zika Virus. This part of the app also explains to users why the game was based off of the Zika Virus. I have also gathered graphics that will be displayed in the background for each screen of the app. 
+
+2. For the next Scrum, I plan on creating a Help Page where users are given instructions on how to play the game. 
+
+3. The impediment for this Scrum are the navigation functionalities. Even though I am creating different components of the app, they will only be displayed after being linked to the main menu where users will have the option of viewing these components. 
+
 ##Demo & Retrospectives 
  * The demo has a video
 
