@@ -20,9 +20,11 @@ US 28- Touch Input- 3 Hours
 
 US 3 - Instructions Page - 3 Hours
 - Assigned to Nida
+-Create the information Page for the Game, so that users can read about the Zika Virus and understand why the game is based on this disease
 
 US 9 - Background and Graphics -  2 Hours
 - Assigned to Nida
+- Search for graphics to display on each screen throughout the game
 
 US 27- Health Bar- 2 Hours
 -Assigned to Pedro
