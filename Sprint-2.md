@@ -58,13 +58,7 @@ Nida
 
 ###4/13 Scrum
 
-Nida
 
-1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. 
-
-2. 
-
-3.
 
 ##Demo & Retrospectives 
  * The demo has a video
