@@ -62,7 +62,7 @@ Nida
 
 1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. I have also done research on how to create button components that will be displayed on the Information Page. Another task that I have accomplished since the last scrum is  
 
-2. For the next scrum, I plan on implementing the Instructions Page for the game. I have viewed other HELP Screen Pages and have created a design for this Page. By the next scrum, this page should be created.
+2. For the next scrum, I plan on implementing the Instructions Page for the game. I have viewed other Help Screen Pages and have created a design for this Page. By the next scrum, this page should be created.
 
 3. The impediment for this scrum involves the issues I am having with Github.I am getting errors when attempting to add my changes to the project. In order to solve this issue, I will attempt to use another computer to add my changes to the project, so that my team members can view the changes that I have made to the code. 
 
