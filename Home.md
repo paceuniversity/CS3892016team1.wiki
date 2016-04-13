@@ -45,6 +45,20 @@ Architecture
     * Scripts: Programmed components of game objects that can be created to produce effects with game objects beyond the scope of what is already provided by Unity. C# is the language used for our scripts.
     * Scenes: Transitional entities containing game objects and their components. Multiple are used in Unity projects, and can be used for various purposes, such as developing gameplay or menus.
 
+* Gameplay Scene
+ * Mosquito
+   * Sprite: Mosquito image
+   * Tag: Enemy
+   * Scripts
+     * EnemyMovement
+     * EnemyHealth
+ * House
+   * Sprite: House Image
+   * Tag: Defense
+   * Scripts
+     * HouseHealth
+ 
+
 ## Sprints
 [Sprint 1](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-1)
 
