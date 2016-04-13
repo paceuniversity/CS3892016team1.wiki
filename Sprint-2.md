@@ -52,12 +52,19 @@ Nida
 
 1. Since the last scrum, I have worked on creating an Information Page that consists of facts about the Zika Virus. This part of the app also explains to users why the game was based off of the Zika Virus. I have also gathered graphics that will be displayed in the background for each screen of the app. 
 
-2. For the next Scrum, I plan on creating a Help Page where users are given instructions on how to play the game. 
+2. For the next Scrum, I plan on researching ways to create a Help Page where users are given instructions on how to play the game. 
 
 3. The impediment for this Scrum are the navigation functionalities. Even though I am creating different components of the app, they will only be displayed after being linked to the main menu where users will have the option of viewing these components. 
 
 ###4/13 Scrum
 
+Nida
+
+1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. I have also done research on how to create button components that will be displayed on the Information Page. Another task that I have accomplished since the last scrum is  
+
+2. For the next scrum, I plan on implementing the Instructions Page for the game. I have viewed other HELP Screen Pages and have created a design for this Page. By the next scrum, this page should be created.
+
+3. The impediment for this scrum involves the issues I am having with Github.I am getting errors when attempting to add my changes to the project. In order to solve this issue, I will attempt to use another computer to add my changes to the project, so that my team members can view the changes that I have made to the code. 
 
 
 ##Demo & Retrospectives 
