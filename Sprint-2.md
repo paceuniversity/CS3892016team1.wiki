@@ -60,7 +60,7 @@ Nida
 
 Nida
 
-1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. I have also done research on how to create button components that will be displayed on the Information Page. Another task that I have accomplished since the last scrum is  
+1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. I have also done research on how to create button components that will be displayed on the Information Page. 
 
 2. For the next scrum, I plan on implementing the Instructions Page for the game. I have viewed other Help Screen Pages and have created a design for this Page. By the next scrum, this page should be created.
 
