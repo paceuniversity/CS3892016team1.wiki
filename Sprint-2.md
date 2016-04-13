@@ -38,6 +38,24 @@ US 24: Game Progression - 3 Hours
 
 ##Scrums
 
+###4/13 Scrum
+
+Russell
+
+1. From the last scrum, I continued my research on touch input. I've learned that raycasts are some form of data structure used for touch interactions, but I'm currently unsure of how it works with Unity in 2D. I've also considered improving the game progression in ways using prefabs and multiple spawn points, but have yet to implement anything yet due to time limitations I noted in my last Scrum.
+
+2. For the next Scrum I have more time and look forward to implementation of touch inputs, potentially raycasts, and adding the objects needed to improve the game's progression. I'm looking forward to implementing most of my tasks for the next Scrum.
+
+3. The main impediment for this Scrum was my lack of free time for the project. I was unable to dedicate as much time as I wanted towards research and had no time for any implementation. I also need to make ensure my local repositories are in check with what is already on GitHub.
+
+Nida
+
+1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. I have also done research on how to create button components that will be displayed on the Information Page. 
+
+2. For the next scrum, I plan on implementing the Instructions Page for the game. I have viewed other Help Screen Pages and have created a design for this Page. By the next scrum, this page should be created.
+
+3. The impediment for this scrum involves the issues I am having with Github.I am getting errors when attempting to add my changes to the project. In order to solve this issue, I will attempt to use another computer to add my changes to the project, so that my team members can view the changes that I have made to the code. 
+
 ###4/11 Scrum
 
 Russell
@@ -55,17 +73,6 @@ Nida
 2. For the next Scrum, I plan on researching ways to create a Help Page where users are given instructions on how to play the game. 
 
 3. The impediment for this Scrum are the navigation functionalities. Even though I am creating different components of the app, they will only be displayed after being linked to the main menu where users will have the option of viewing these components. 
-
-###4/13 Scrum
-
-Nida
-
-1. Since the last scrum, I have gathered more graphics that will be displayed in the background for each screen on the app. I have also done research on how to create button components that will be displayed on the Information Page. 
-
-2. For the next scrum, I plan on implementing the Instructions Page for the game. I have viewed other Help Screen Pages and have created a design for this Page. By the next scrum, this page should be created.
-
-3. The impediment for this scrum involves the issues I am having with Github.I am getting errors when attempting to add my changes to the project. In order to solve this issue, I will attempt to use another computer to add my changes to the project, so that my team members can view the changes that I have made to the code. 
-
 
 ##Demo & Retrospectives 
  * The demo has a video
