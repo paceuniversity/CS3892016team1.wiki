@@ -59,11 +59,11 @@ Nida
 Pedro
 
 
-1.Since last scrum because of heath issues I haven’t been able to do any work
+1. Since last scrum because of heath issues I haven’t been able to do any work
 
 2. For next scrum I plan to catch up in the health bar again
 
-3.unfortunately, I got health problems and wasn’t able to do anything and this was the biggest impediment for me.
+3. unfortunately, I got health problems and wasn’t able to do anything and this was the biggest impediment for me.
 
 
 ###4/11 Scrum
@@ -86,11 +86,11 @@ Nida
 
 Pedro
 
-1.At the this Scrum I worked on the main menu screen, I spend about 2 hours on it during the weekend and this part is almost done, just needing some design adjusts that will be done with time
+1. At the this Scrum I worked on the main menu screen, I spend about 2 hours on it during the weekend and this part is almost done, just needing some design adjusts that will be done with time
 
 2. For the next scrum I plan to start on the health bar so if every think goes as planned it will be done by there
 
-3.I haven’t had any huge impediment for this task, however I don’t know how it will work with the health bar (My next work)
+3. I haven’t had any huge impediment for this task, however I don’t know how it will work with the health bar (My next work)
 
 
 ##Demo & Retrospectives 
