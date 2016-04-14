@@ -56,6 +56,16 @@ Nida
 
 3. The impediment for this scrum involves the issues I am having with Github.I am getting errors when attempting to add my changes to the project. In order to solve this issue, I will attempt to use another computer to add my changes to the project, so that my team members can view the changes that I have made to the code. 
 
+Pedro
+
+
+1.Since last scrum because of heath issues I haven’t been able to do any work
+
+2. For next scrum I plan to catch up in the health bar again
+
+3.Unfortunaly I got health problems and wasn’t able to do anything and this was the biggest impediment for me.
+
+
 ###4/11 Scrum
 
 Russell
@@ -73,6 +83,15 @@ Nida
 2. For the next Scrum, I plan on researching ways to create a Help Page where users are given instructions on how to play the game. 
 
 3. The impediment for this Scrum are the navigation functionalities. Even though I am creating different components of the app, they will only be displayed after being linked to the main menu where users will have the option of viewing these components. 
+
+Pedro
+
+1.At the this Scrum I worked on the main menu screen, I spend about 2 hours on it during the weekend and this part is almost done, just needing some design adjusts that will be done with time
+
+2. For the next scrum I plan to start on the health bar so if every think goes as planned it will be done by there
+
+3.I haven’t had any huge impediment for this task, however I don’t know how it will work with the health bar (My next work)
+
 
 ##Demo & Retrospectives 
  * The demo has a video
