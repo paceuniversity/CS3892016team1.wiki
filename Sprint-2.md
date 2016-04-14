@@ -63,7 +63,7 @@ Pedro
 
 2. For next scrum I plan to catch up in the health bar again
 
-3.Unfortunaly I got health problems and wasn’t able to do anything and this was the biggest impediment for me.
+3.unfortunately, I got health problems and wasn’t able to do anything and this was the biggest impediment for me.
 
 
 ###4/11 Scrum
