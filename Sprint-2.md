@@ -38,6 +38,16 @@ US 24: Game Progression - 3 Hours
 
 ##Scrums
 
+###4/18 Scrum
+
+Nida
+
+1. Since the last Scrum, I have created the Help Page Screen for the game, which will be utilized in the case of users needing instructions on how to play the game. I have also added buttons for navigating between each screen in the game, whether it be from the Game Over screen to the Play Again screen or the Main Menu Screen to the Info Page Screen.   
+
+2. For the next Scrum, I plan on reviewing the screens for the game, making sure that each one is working. During today's Scrum, out team discussed a few spelling and layout errors in the First Screen that displays the title of the game. I will make sure to fix these errors before the Demo in two days. I will also be setting the background for the actual game screen, where the mosquitos are attacking the house and the user must tap on each to remove them from the screen.  
+
+3. The main impediment for this Scrum is working with methods in Unity. The methods that were most utilized during this Scrum involved navigating from one screen to another when a user presses a button. 
+
 ###4/13 Scrum
 
 Russell
