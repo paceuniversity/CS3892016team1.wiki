@@ -40,6 +40,14 @@ US 24: Game Progression - 3 Hours
 
 ###4/18 Scrum
 
+Russell
+
+1. Since the last scrum, I've managed to implement the touch functionality with the mosquitoes on the gameplay scene, added various spawners to the mosquitoes, enhanced the mosquito movement script so they move towards the house from any position, and allowed for the mosquito sprite to rotate towards the house appropriately.
+
+2. I've done the touch functionality and most of the base for the game progression user stories I've been assigned, so I'm planning on enhancing the gameplay a little more. Doing so would include fixing the health scripts for the mosquitoes and creating a plane for mosquito spawns rather than a single point.
+
+3. The biggest impediment this Scrum definitely had to be the touch input. I had some trouble figuring out the appropriate methods that needed to be used with it, otherwise what would happen is touching to destroy a mosquito would destroy all of the duplicate ones. Another would be the weird interaction with the health script, which I'm leaving to try and fix before the demo or figure it out, and possibly change it for the next sprint.
+
 Nida
 
 1. Since the last Scrum, I have created the Help Page Screen for the game, which will be utilized in the case of users needing instructions on how to play the game. I have also added buttons for navigating between each screen in the game, whether it be from the Game Over screen to the Play Again screen or the Main Menu Screen to the Info Page Screen.   
