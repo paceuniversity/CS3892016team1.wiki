@@ -113,12 +113,12 @@ Pedro
 
 ##Demo & Retrospectives 
  * Total Number of User Stories Planned: 8
- * Total Number of User Stories Implemented: 5
+ * Total Number of User Stories Implemented: 7
    
  * Total Time: 16 Hours
- * Total Time Taken: 28 Hours
+ * Total Time Taken: 32 Hours
 
- * [Sprint 2 Demo Video]
+ * [Sprint 2 Demo Video](https://youtu.be/tW-eZiuvcbs)
 
 Code: 
  * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
