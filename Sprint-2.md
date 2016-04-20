@@ -112,15 +112,29 @@ Pedro
 
 
 ##Demo & Retrospectives 
- * The demo has a video
+ * Total Number of User Stories Planned: 8
+ * Total Number of User Stories Implemented: 5
+   
+ * Total Time: 16 Hours
+ * Total Time Taken: 28 Hours
 
-##Code
- * Link to the code. Be sure that all team members contribute to the code.
+ * [Sprint 2 Demo Video]
 
-##Testing
- * Link to bug reports organized by sprint
- * Testing report
+Code: 
+ * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
+ * [Sprint 2 Demo .apk]
 
-##Auditing
- * Red/orange/green status
- * Auditing report
+Summary: Continuing from last our last sprint, although improved, we still need to improve our communications further. When we're working on specific tasks, we should notify each other of what we're doing and when we plan to commit so we have a more streamline scheduling idea amongst the team. We should also show each other graphics or upload them onto Slack before committing them so we can worry less about confusing commits. For what we should stop doing, we need to stop procrastinating when it comes to code commits. Although most of us are working according to our time alloted, we don't submit the more code intensive commits until the end of the sprint, and that has caused some mishaps this sprint. We should continue working at the pace we are in this sprint, as compared to the first sprint, we accomplished a lot for the basis of our game and it's navigation. While it's not perfect, it works as a rough state for where our game should be at.
+
+Burndown Chart for the Sprint:
+
+![Sprint 2 Burndown Chart]
+
+What Needs to Be Done:
+
+1. Health bars
+2. Scoring of some type
+3. Review of gameplay and potential changes for improvements
+4. Script checking and potential condensing
+5. Potential updating of sprites for the gameplay scene
+6. If time permits, possibility of a leaderboard
