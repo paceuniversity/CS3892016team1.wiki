@@ -56,6 +56,13 @@ Nida
 
 3. The main impediment for this Scrum is working with methods in Unity. The methods that were most utilized during this Scrum involved navigating from one screen to another when a user presses a button. 
 
+Pedro 
+
+1. Since last scrum I worked with Marcus in the stop button. However it got some problems when we added it with the new version of the mosquitoes movements
+2. For next scrum I’m going to fix the problem with the stop and the movements compatibility
+3. For this scrum I had the problem that the code changed during the development changing how we should do the pause functionality
+
+
 ###4/13 Scrum
 
 Russell
