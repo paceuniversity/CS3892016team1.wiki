@@ -9,7 +9,7 @@ US 25: Point Scoring - 2 Hours
 * Allow scoring to be done in after every game session
 * Record the highest score and update it if it is beaten
 
-US 34: Boosts to Change How You Kill the Mosquitoes
+US 34: Boosts to Change How You Kill the Mosquitoes - 2 Hours
 * Assigned to: Russell
 * Create a boost that appears randomly that destroys all current mosquitoes on the screen.
 
