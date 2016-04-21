@@ -129,7 +129,7 @@ Pedro
 
 Code: 
  * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
- * [Sprint 2 Demo .apk]
+ * [Sprint 2 Demo .apk](https://github.com/rgee258/CS3892016-Team1-Sprint2-apk)
 
 Summary: Continuing from last our last sprint, although improved, we still need to improve our communications further. When we're working on specific tasks, we should notify each other of what we're doing and when we plan to commit so we have a more streamline scheduling idea amongst the team. We should also show each other graphics or upload them onto Slack before committing them so we can worry less about confusing commits. For what we should stop doing, we need to stop procrastinating when it comes to code commits. Although most of us are working according to our time alloted, we don't submit the more code intensive commits until the end of the sprint, and that has caused some mishaps this sprint. We should continue working at the pace we are in this sprint, as compared to the first sprint, we accomplished a lot for the basis of our game and it's navigation. While it's not perfect, it works as a rough state for where our game should be at.
 
