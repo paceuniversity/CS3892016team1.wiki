@@ -135,13 +135,14 @@ Summary: Continuing from last our last sprint, although improved, we still need 
 
 Burndown Chart for the Sprint:
 
-![Sprint 2 Burndown Chart]
+![Sprint 2 Burndown Chart](https://github.com/rgee258/CS389-Photos/blob/master/Sprint2Burndown.PNG)
 
 What Needs to Be Done:
 
 1. Health bars
 2. Scoring of some type
-3. Review of gameplay and potential changes for improvements
-4. Script checking and potential condensing
-5. Potential updating of sprites for the gameplay scene
-6. If time permits, possibility of a leaderboard
+3. Improved and streamlined graphics
+4. Sound effects
+5. Additional game complexity
+6. Consideration of an exit button
+7. Script checking and potential condensing
