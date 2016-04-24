@@ -13,7 +13,7 @@ US 16: Performance - 2 Hours
 * Review and condense scripts to lessen the game's constraints and make it easier to organize the game
 
 US 25: Point Scoring - 2 Hours
-* Assigned to: Russell
+* Assigned to: Pedro
 * Allow scoring to be done in after every game session
 * Record the highest score and update it if it is beaten
 
