@@ -4,16 +4,32 @@ Total Number of User Stories:
 
 Total Number of Hours: 
 
+US 2: Internationalization - 2 Hours
+* Assigned to: Pedro
+* Allow for language settings that suit either a Portuguese or English Android user
+
+US 16: Performance - 2 Hours
+* Assigned to: Marcus
+* Review and condense scripts to lessen the game's constraints and make it easier to organize the game
+
 US 25: Point Scoring - 2 Hours
 * Assigned to: Russell
 * Allow scoring to be done in after every game session
 * Record the highest score and update it if it is beaten
 
+US 27: Create a Health Status Bar - 2 Hours
+* Assigned to: Pedro
+* Create a health bar to indicate the end of the game
+
 US 34: Boosts to Change How You Kill the Mosquitoes - 2 Hours
 * Assigned to: Russell
 * Create a boost that appears randomly that destroys all current mosquitoes on the screen.
 
-US 37: Adds Sound Effects - 2 Hours 
+US 35: Boosts to Change How the Mosquitoes Behave on Screen - 2 Hours
+* Assigned to: Marcus
+* Create a boost that stops mosquitoes so you can damage them freely
+
+US 37: Add Sound Effects - 2 Hours 
 * Assigned to: Nida
 * Add sounds effects while the user is playing the game
 * Each time a mosquito is killed, a sound effect should be played
