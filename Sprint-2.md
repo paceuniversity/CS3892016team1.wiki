@@ -120,7 +120,7 @@ Pedro
 
 ##Demo & Retrospectives 
  * Total Number of User Stories Planned: 8
- * Total Number of User Stories Implemented: 7
+ * Total Number of User Stories Implemented: 6
    
  * Total Time: 16 Hours
  * Total Time Taken: 32 Hours
