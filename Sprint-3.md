@@ -43,6 +43,9 @@ US 39: Spawning - 2 Hours
 * Expand beyond the basic spawning currently created and make a spawn plane rather than a spawn point.
 
 ##Scrums
+
+Nida
+
 1. Since the last scrum, I have learned different methods of implementing sound effects in the game. The decision to incorporate a sound whenever a mosquito is tapped or whenever a certain amount of mosquitoes are tapped remain. 
 
 2. For the next scrum, I plan on beginning the implementation process for sound effects, During today’s scrum, our team discussed the possibility of adding background music for the game while the user navigates between scenes. 
