@@ -44,6 +44,16 @@ US 39: Spawning - 2 Hours
 
 ##Scrums
 
+###4/25 Scrum
+
+Russell
+
+1. After our last scrum and demo, I've been able to further randomize the spawning of the mosquitoes onto a plane rather than a point. Now there is more randomized spawning which adds more challenge to the game.
+
+2. My plans for the next scrum consist of committing the latest changes of the added spawning planes, and beginning to work on a randomly appearing boost which destroys all the mosquitoes currently on the screen.
+
+3. This scrum's biggest impediment consisted mainly of time constraints, as I didn't have much free time so instead of getting both of my tasks done early like I had originally planned, I only finished one.
+
 Nida
 
 1. Since the last scrum, I have learned different methods of implementing sound effects in the game. The decision to incorporate a sound whenever a mosquito is tapped or whenever a certain amount of mosquitoes are tapped remain. 
