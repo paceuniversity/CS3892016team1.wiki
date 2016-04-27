@@ -60,7 +60,7 @@ Nida
 
 2. For the next scrum, I plan on adjusting the graphics of the game in order to emphasize the Brazilian theme. During today’s scrum. we were told that our game app lacks the Brazilian theme. In order to rectify this issue, I will adjust the graphics. I will also implement the functionality of muting the background music. 
 
-3.The main impediment for this Scrum is capturing the Brazilian theme without making the interface look cluttered. Another impediment is the muting functionality that is triggered by a slider component. I am not sure how to implement this since the slider component requires a separate method to be made to perform an acton. 
+3. The main impediment for this Scrum is capturing the Brazilian theme without making the interface look cluttered. Another impediment is the muting functionality that is triggered by a slider component. I am not sure how to implement this since the slider component requires a separate method to be made to perform an acton. 
 
 ###4/25 Scrum
 
