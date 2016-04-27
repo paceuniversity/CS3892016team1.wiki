@@ -44,6 +44,16 @@ US 39: Spawning - 2 Hours
 
 ##Scrums
 
+###4/27 Scrum
+
+Russell
+
+1. From the last scrum I've been able to create a one time boost that is called Bug Spray for a game session that destroys all of the current mosquitoes on the screen. Once used, the button is removed for the game session.
+
+2. For the next scrum I want to polish and commit my additional boost. From there, as we have some bigger issues that requires some more time, I plan on helping my other teammates for doing them.
+
+3. This scrum's biggest impediment was considering how to implement the boost, as it was similar to the other boost already created by Marcus. Also, I haven't been feeling the best physically this time around, so that's reduced the time I had to use for the project from the last scrum.
+
 ###4/25 Scrum
 
 Russell
