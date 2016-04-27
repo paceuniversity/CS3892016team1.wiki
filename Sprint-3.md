@@ -55,6 +55,7 @@ Russell
 3. This scrum's biggest impediment was considering how to implement the boost, as it was similar to the other boost already created by Marcus. Also, I haven't been feeling the best physically this time around, so that's reduced the time I had to use for the project from the last scrum.
 
 Nida
+
 1. Since the last scrum, I have implemented the background music while the user is navigating through the screens of the app. I have also implemented the sound effects for the game, so that after every few mosquitos are tapped, the sound effect is played. 
 
 2. For the next scrum, I plan on adjusting the graphics of the game in order to emphasize the Brazilian theme. During today’s scrum. we were told that our game app lacks the Brazilian theme. In order to rectify this issue, I will adjust the graphics. I will also implement the functionality of muting the background music. 
