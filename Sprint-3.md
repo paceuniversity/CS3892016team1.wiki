@@ -48,6 +48,16 @@ US 39: Spawning - 2 Hours
 
 ##Scrums
 
+###5/2 Scrum
+
+Russell
+
+1. Since we didn't officially hold scrum in class, but we did have a scrum based group meeting after class had ended, I wasn't sure if we had to put this on the wiki or not, hence why it's a day late. Anyway, from the last scrum I was able to finish up my bug spray boost and get it completed.
+
+2. There is no next scrum as the next class session is the final demo, but the plan until the final demo is to make sure we add the Zika based game over ads and finish up the presentation for said demo.
+
+3. The biggest impediment this time around was actually recreating the way my bug spray boost worked for the game. Originally I had based it off of game objects such as the mosquito, but the other boost Marcus has made was in the UI layer, so I had to readjust most of my original plan towards for a maintained standard for the boosts.
+
 ###4/27 Scrum
 
 Russell
