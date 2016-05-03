@@ -2,13 +2,13 @@
 
 Total Number of User Stories: 10
 
-Total Number of Hours: 20
+Total Number of Hours: 19
 
 US 2: Internationalization - 2 Hours
 * Assigned to: Pedro
 * Allow for language settings that suit either a Portuguese or English Android user
 
-US 9: Background and Graphics - 2 Hours
+US 9: Background and Graphics - 1 Hour
 * Assigned to: Pedro
 * Search for graphics to display on each screen throughout the game
 
@@ -88,7 +88,7 @@ Nida
  * Total Number of User Stories Planned: 10
  * Total Number of User Stories Implemented: 10
    
- * Total Time: 20 Hours
+ * Total Time: 19 Hours
  * Total Time Taken: 28 Hours
 
  * [Sprint 3 Demo Video]()
