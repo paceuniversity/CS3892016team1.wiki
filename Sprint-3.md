@@ -58,6 +58,14 @@ Russell
 
 3. The biggest impediment this time around was actually recreating the way my bug spray boost worked for the game. Originally I had based it off of game objects such as the mosquito, but the other boost Marcus has made was in the UI layer, so I had to readjust most of my original plan towards for a maintained standard for the boosts.
 
+Nida
+
+1. Since the last scrum, I was able to add to the design of our app with the Zika Virus Branding. During the second demo, many people agreed that our app lacked the Brazilian theme, so each team member added what we refer to as advertisements for the Zika Virus, which will appear after the user has lost the game. 
+
+2. The next class involves the demo, so during the time before then, we will be polishing our app and making sure it is suitable for the presentation. 
+
+3. The biggest impediment for this scrum was determining how to incorporate the Brazilian theme in our app without cluttering each screen with information and images, which might overwhelm the user while they play the game. 
+
 ###4/27 Scrum
 
 Russell
