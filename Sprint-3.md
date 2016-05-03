@@ -8,6 +8,10 @@ US 2: Internationalization - 2 Hours
 * Assigned to: Pedro
 * Allow for language settings that suit either a Portuguese or English Android user
 
+US 9: Background and Graphics - 2 Hours
+* Assigned to: Pedro
+* Search for graphics to display on each screen throughout the game
+
 US 16: Performance - 2 Hours
 * Assigned to: Marcus
 * Review and condense scripts to lessen the game's constraints and make it easier to organize the game
