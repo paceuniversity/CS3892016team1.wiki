@@ -2,7 +2,7 @@
 
 Total Number of User Stories: 10
 
-Total Number of Hours: 32
+Total Number of Hours: 20
 
 US 2: Internationalization - 2 Hours
 * Assigned to: Pedro
@@ -85,15 +85,20 @@ Nida
 3. The main impediment for this Scrum is editing the scenes of other members of the team, I have to first understand how the scene that was created to include touch input works in order to add the sound effect feature. 
 
 ##Demo & Retrospectives 
- * The demo has a video
+ * Total Number of User Stories Planned: 10
+ * Total Number of User Stories Implemented: 10
+   
+ * Total Time: 20 Hours
+ * Total Time Taken: 28 Hours
 
-##Code
- * Link to the code. Be sure that all team members contribute to the code.
+ * [Sprint 3 Demo Video]()
 
-##Testing
- * Link to bug reports organized by sprint
- * Testing report
+Code: 
+ * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
+ * [Sprint 3 Demo .apk]()
 
-##Auditing
- * Red/orange/green status
- * Auditing report
+Summary: When compared to our last sprint, we've improved communications further and managed to get more done this time around. The number of user stories we had planned for were actually all fulfilled, and all of the major tasks were finished earlier when compared to other sprints. We still had some issues when it came to consulting others about changes or potential changes, and overall, our app is much more polished than it was previously. It would have been great to have reached this flow in the last sprint, but reaching this point shows how much we've managed to pull off as a team.
+
+Burndown Chart for the Sprint:
+
+![Sprint 3 Burndown Chart]()
