@@ -5,6 +5,7 @@ Technical:
 * Android Studio - as an IDE for our code.
 * GitHub - as a method of sharing changes that each team member creates while working on the code.
 * Unity SDK - the engine used for creating our game.
+* GitHub - the location containing our code repository and documentation for the app.
 
 Communication: 
 * [Slack](https://cs3892016.slack.com/) - as a way of sending messages to each team member to discuss updates, concerns, or issues while working on the app. 
