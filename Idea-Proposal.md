@@ -3,7 +3,7 @@
 #* Building apps for Brazil
 
 ### 1. What is the name of the app you want to develop? (Tentative name) 
-Um Inimigo com Asas
+Zika Defender
 
 ### 2. What is the app you want to develop? (Description in less than 250 words)
 The app we want to develop is based on the current health crisis in Brazil. The Zika Virus is a disease that is spread to people primarily through the bite of infected mosquitoes. Our app will approach this health concern in a lighter manner. We will create a game, in which the different levels consist of the player preventing the spread of this virus by tapping on their screen whenever a mosquito is in sight before they reach a structure with Brazilians inside. While playing each level, the user will find that each screen will have a background image of Brazilian settings. The player will win points by preventing the mosquitoes from approaching the people before the disease is spread. We will also include an information screen that explains the origin of the Zika Virus, so players understand the significance of mosquitoes in Brazil. Additional screens, such as a "Game Over" screen will also provide information of the disease, so our app can promote awareness of the Zika Virus and offer an enjoyable game experience.
