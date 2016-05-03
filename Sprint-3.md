@@ -101,4 +101,4 @@ Summary: When compared to our last sprint, we've improved communications further
 
 Burndown Chart for the Sprint:
 
-![Sprint 3 Burndown Chart]()
+![Sprint 3 Burndown Chart](https://github.com/rgee258/CS389-Photos/blob/master/Sprint2Burndown.PNG)
