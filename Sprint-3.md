@@ -1,8 +1,8 @@
 ##Sprint Planning / Goals
 
-Total Number of User Stories: 
+Total Number of User Stories: 10
 
-Total Number of Hours: 
+Total Number of Hours: 32
 
 US 2: Internationalization - 2 Hours
 * Assigned to: Pedro
