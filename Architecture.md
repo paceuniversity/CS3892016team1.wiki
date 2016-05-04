@@ -1,1 +1,1 @@
-![Architecture](https://github.com/rgee258/CS389-Photos/blob/master/Architecture1.PNG)
+![Architecture](https://github.com/rgee258/CS389-Photos/blob/master/Architecture.PNG)
