@@ -66,6 +66,15 @@ Nida
 
 3. The biggest impediment for this scrum was determining how to incorporate the Brazilian theme in our app without cluttering each screen with information and images, which might overwhelm the user while they play the game. 
 
+Pedro
+
+1. Since last scrum basically fixed a lot of bugs (health bar, sound system, and internationalization system), implemented the score and highs score system, add animation in the time boost, and implemented sound on and off.
+
+2. I still hope I will be able to finish the internationalization by the end of the sprint
+
+3. Again, this time I didn’t had any impediment during the development, most of my working time was spend on fixing bugs.
+
+
 ###4/27 Scrum
 
 Russell
@@ -84,6 +93,15 @@ Nida
 
 3. The main impediment for this Scrum is capturing the Brazilian theme without making the interface look cluttered. Another impediment is the muting functionality that is triggered by a slider component. I am not sure how to implement this since the slider component requires a separate method to be made to perform an acton. 
 
+Pedro
+
+1. Since last scrum basically fixed some bugs and helped Marcus with the boost
+
+2. I still hope I will be able to finish the internationalization by next scrum
+
+3. The only impediment was that I didn’t had much time to finish what I had planned to do
+
+
 ###4/25 Scrum
 
 Russell
@@ -101,6 +119,16 @@ Nida
 2. For the next scrum, I plan on beginning the implementation process for sound effects, During today’s scrum, our team discussed the possibility of adding background music for the game while the user navigates between scenes. 
 
 3. The main impediment for this Scrum is editing the scenes of other members of the team, I have to first understand how the scene that was created to include touch input works in order to add the sound effect feature. 
+
+
+Pedro
+
+1. Since last demo I manage to do the health bar, start the internationalization and change some of the game design
+
+2. I hope I will be able to finish the internationalization by next scrum
+
+3. This time I didn’t had any impediment in the development
+
 
 ##Demo & Retrospectives 
  * Total Number of User Stories Planned: 10
