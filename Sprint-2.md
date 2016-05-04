@@ -32,7 +32,7 @@ US 27: Health Bar - 2 Hours
 - Assigned to Pedro
 - Create a health bar to indicate the end of the game
 
-US 24: Game Progression - 3 Hours
+US 24: Progressive Difficulty - 3 Hours
 - Assigned to Russell
 - Add to the game with multiple mosquitos flying throughout the screen while the game is in progress
 
