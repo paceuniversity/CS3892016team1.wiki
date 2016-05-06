@@ -1,4 +1,4 @@
-##Sprint Planning / Goal
+##Sprint Planning / Goals
 
 Total Number of User Stories: 5
 
