@@ -1,6 +1,6 @@
 ## The 2016 theme is: Apps Relating to Brazilian Culture and Mobile Market
 
-#* Building apps for Brazil
+# Building apps for Brazil
 
 ### 1. What is the name of the app you want to develop? (Tentative name) 
 Zika Defender
