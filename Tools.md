@@ -1,12 +1,27 @@
 Project Management:
-* Google Calendar - will be used as a method of setting deadlines to keep the team members motivated to complete each task that they have agreed to do before a given time and date.
+
+1. Google Calendar - will be used as a method of setting deadlines to keep the team members motivated to complete each task that they have agreed to do before a given time and date.
  
 Technical:
-* Android Studio - as an IDE for our code.
-* GitHub - as a method of sharing changes that each team member creates while working on the code.
-* Unity SDK - the engine used for creating our game.
-* GitHub - the location containing our code repository and documentation for the app.
+
+1. GitHub - the location containing our code repository and documentation for the app, and a method of sharing changes that each team member creates while working on the code.
+
+2. Unity Engine - the engine used for creating our game.
+
+3. Google Docs - we've set up some Google Docs to store some of our documents that we use throughout the project. We can also make use of the provided group chats available with it.
+
+4. Microsoft Excel - for creating our burndown charts.
+
+5. Proto.io - used when we were creating the initial UI and UX design for our app.
 
 Communication: 
-* [Slack](https://cs3892016.slack.com/) - as a way of sending messages to each team member to discuss updates, concerns, or issues while working on the app. 
-* Email - as an alternative to Slack, team members can also email each other to discuss information about the app. 
+
+1. Face-to-face Meetings - meetings we did in person mostly during class to discuss our progress personally and to hold our scrums.
+
+2. [Slack](https://cs3892016.slack.com/) - as a way of sending messages to each team member to discuss updates, concerns, or issues while working on the app. 
+
+3. Email - as an alternative to Slack, team members can also email each other to discuss information about the app.
+
+4. Google Docs - to make use of the provided group chat as we worked on documents.
+
+5. Facebook Messenger - for communications that we may need to do quickly without going through Slack.
