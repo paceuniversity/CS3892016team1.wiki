@@ -142,7 +142,7 @@ Code:
  * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
  * [Sprint 3 Demo .apk](http://bit.ly/zikaDefender)
 
-Summary: When compared to our last sprint, we've improved communications further and managed to get more done this time around. The number of user stories we had planned for were actually all fulfilled, and all of the major tasks were finished earlier when compared to other sprints. We still had some issues when it came to consulting others about changes or potential changes, and overall, our app is much more polished than it was previously. It would have been great to have reached this flow in the last sprint, but reaching this point shows how much we've managed to pull off as a team.
+Summary: When compared to our last sprint, we've improved communications further and managed to get more done this time around. The number of user stories we had planned for were actually all fulfilled, and all of the major tasks were finished earlier when compared to other sprints. We still had some issues when it came to consulting others about changes or potential changes, but overall, our app is much more polished than it was previously. It would have been great to have reached this flow in the last sprint, but reaching this point shows how much we've managed to pull off as a team.
 
 Burndown Chart for the Sprint:
 
