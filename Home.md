@@ -36,6 +36,10 @@ Design: [UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb
 
 [Architecture](https://github.com/paceuniversity/CS3892016team1/wiki/Architecture)
 
+## Content
+
+[Wiki Images](https://github.com/rgee258/CS389-Photos)
+
 ## Sprints
 [Sprint 1](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-1)
 
