@@ -137,11 +137,11 @@ Pedro
  * Total Time: 19 Hours
  * Total Time Taken: 28 Hours
 
- * [Sprint 3 Demo Video]()
+ * [Sprint 3 Demo Video](https://www.youtube.com/watch?v=P-bN42b7N_0&feature=youtu.be)
 
 Code: 
  * [Project Repository](https://github.com/paceuniversity/CS3892016team1)
- * [Sprint 3 Demo .apk]()
+ * [Sprint 3 Demo .apk](http://bit.ly/zikaDefender)
 
 Summary: When compared to our last sprint, we've improved communications further and managed to get more done this time around. The number of user stories we had planned for were actually all fulfilled, and all of the major tasks were finished earlier when compared to other sprints. We still had some issues when it came to consulting others about changes or potential changes, and overall, our app is much more polished than it was previously. It would have been great to have reached this flow in the last sprint, but reaching this point shows how much we've managed to pull off as a team.
 
