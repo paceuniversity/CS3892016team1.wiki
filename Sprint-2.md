@@ -6,7 +6,8 @@ Total Number of Hours: 16
 
 US 1: Welcome Screen - 2 Hours
 - Assigned to: Pedro
-- Create a main menu with different navigation options. The buttons that would be displayed on the main menu are Play and the Settings options.
+- Create a main menu with different navigation options. 
+- The buttons that would be displayed on the main menu are Play and the Settings options.
 
 US 4: Pause Functionality - 2 Hours
 - Assigned to: Marcus
