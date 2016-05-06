@@ -32,9 +32,7 @@ Our product [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyf
 
 ## Architecture and Design
 
-Design
-
-* [UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb6-cc4f80fbebca&v=2)
+Design: [UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb6-cc4f80fbebca&v=2)
 
 [Architecture](https://github.com/paceuniversity/CS3892016team1/wiki/Architecture)
 
