@@ -4,7 +4,7 @@ Project Management:
  
 Technical:
 
-1. GitHub - the location containing our code repository and documentation for the app, and a method of sharing changes that each team member creates while working on the code.
+1. [GitHub](https://github.com/paceuniversity/CS3892016team1/wiki) - the location containing our code repository and documentation for the app, and a method of sharing changes that each team member creates while working on the code.
 
 2. Unity Engine - the engine used for creating our game.
 
@@ -12,7 +12,7 @@ Technical:
 
 4. Microsoft Excel - for creating our burndown charts.
 
-5. Proto.io - used when we were creating the initial UI and UX design for our app.
+5. [Proto.io](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb6-cc4f80fbebca&v=2) - used when we were creating the initial UI and UX design for our app.
 
 Communication: 
 
