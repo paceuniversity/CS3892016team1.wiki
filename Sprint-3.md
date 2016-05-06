@@ -74,7 +74,6 @@ Pedro
 
 3. Again, this time I didn’t had any impediment during the development, most of my working time was spend on fixing bugs.
 
-
 ###4/27 Scrum
 
 Russell
@@ -148,3 +147,10 @@ Summary: When compared to our last sprint, we've improved communications further
 Burndown Chart for the Sprint:
 
 ![Sprint 3 Burndown Chart](https://github.com/rgee258/CS389-Photos/blob/master/Sprint3Burndown.PNG)
+
+Possible Things to Add if We Continue in the Future:
+
+1. Add more gameplay depth
+2. Better gameplay Features
+3. Improved user interface
+4. Enhanced Zika virus branding to improve our theme
