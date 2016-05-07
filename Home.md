@@ -20,11 +20,11 @@ Our [Idea Proposal](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-P
 
 ## Calendar
 
-Our project [Calendar](http://bit.ly/20EFEc6)
+Our Project [Calendar](http://bit.ly/20EFEc6)
 
 ## Product Backlog
 
-Our product [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
+Our Product [Backlog](https://docs.google.com/spreadsheets/d/1fLOx0lw-NdtiehLHyflOL-zBtBdAHptCcYWy67qrzQA/edit?usp=sharing)
 
 [Preliminary Product Backlog Work](https://github.com/paceuniversity/CS3892016team1/wiki/Preliminary-Backlog-Work)
 
