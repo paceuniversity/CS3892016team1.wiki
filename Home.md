@@ -16,7 +16,7 @@ Pedro Borges Pio | pb44320n@pace.edu | Product Owner
 There are many ways to raise awareness about current situations, and what better way is there than by playing a game? To spread awareness about the current Zika Virus in Brazil, we are developing our app, Zika Defender. Based on a mix of popular tower defense and arcade games, help slow the spread of the Zika Virus by eliminating the mosquitoes before they reach the humans. Enjoy playing in different settings of Brazil, improving your skill as you work to stop the spread of the Zika Virus, and learning more about this disease while you play.
 ## Idea Proposal
 
-The Idea Proposal can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal)
+Our [Idea Proposal](https://github.com/paceuniversity/CS3892016team1/wiki/Idea-Proposal)
 
 ## Calendar
 
@@ -48,10 +48,10 @@ Design: [UI/UX Demo](https://pedrobpio.proto.io/share/?id=01bd1e6a-e1f3-4639-9bb
 [Sprint 3](https://github.com/paceuniversity/CS3892016team1/wiki/Sprint-3)
 
 ## Process Description
-* Reflection on the process used during the project (to be done at the end of the semester)
+Our [Project Reflection](https://github.com/paceuniversity/CS3892016team1/wiki/Reflection)
 
 ## Communications
-The Communications can be found [here] (https://github.com/paceuniversity/CS3892016team1/wiki/Communications)
+Our [Communications](https://github.com/paceuniversity/CS3892016team1/wiki/Communications)
 
 ## Tools
-The Tools can be found [here](https://github.com/paceuniversity/CS3892016team1/wiki/Tools)
+Our [Tools](https://github.com/paceuniversity/CS3892016team1/wiki/Tools)
